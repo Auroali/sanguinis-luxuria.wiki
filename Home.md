@@ -1,0 +1,1 @@
+This wiki page will document datapack features for 1.2.0

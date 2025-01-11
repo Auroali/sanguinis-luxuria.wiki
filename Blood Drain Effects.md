@@ -26,7 +26,7 @@ The ID of the status effect to apply
 A floating point number describing the chance for this effect to be applied, with 0 being 0% and 1 being 100%.
 Defaults to 1.
 ### `duration` - optional
-The duration of the effect, once applied.
+The duration of the effect in ticks, once applied. Defaults to 300.
 
 ## Applying effects
 When an entity that matches the `entity` field of a blood drain effect has their blood drained,

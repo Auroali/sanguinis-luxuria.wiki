@@ -6,8 +6,21 @@ is (see below) and additional fields depending on the type.
 This condition operates on the ConversionContext of a given conversion. 
 At least one of the below fields must be present.
 
-### `conversion` - optional
+- `conversion` - optional
 Can be either `converting` or `deconverting`, and will only pass for conversions
 with the specified conversion direction.
-### `predicate` - optional
+
+- `predicate` - optional
 An entity predicate.
+
+## sanguinisluxura:or
+Only succeeds if at least one sub-condition succeeds
+
+- `conditions`
+A list of conditions
+
+## sanguinisluxura:and
+Only succeeds if all sub-conditions succeed
+
+- `conditions`
+A list of conditions

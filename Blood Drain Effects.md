@@ -6,9 +6,15 @@ Custom blood drain effects can be specified under `data/<namespace>/blood_drain_
 {
   "effects": [
     {
-      "effect": "minecraft:hunger",
-      "chance": 0.5,
-      "duration": 300
+      "type": "sanguinisluxuria:status_effect",
+      "chance": 0.9,
+      "effect": "minecraft:hunger"
+    },
+    {
+      "type": "sanguinisluxuria:status_effect",
+      "chance": 0.73,
+      "duration": 100,
+      "effect": "minecraft:weakness"
     }
   ],
   "entity": "minecraft:zombie"
@@ -20,13 +26,28 @@ A Json array of blood drain effects.
 The target entity. Can be either a direct entity reference or a tag reference.
 
 ## Blood Drain Effect Format
-- `effect`
-The ID of the status effect to apply
+- `type`
+The type of blood drain effect (see below)
+### Builtin Types
+#### 'sanguinisluxuria:status_effect'
 - `chance` - optional
 A floating point number describing the chance for this effect to be applied, with 0 being 0% and 1 being 100%.
 Defaults to 1.
 - `duration` - optional
 The duration of the effect in ticks, once applied. Defaults to 300.
+
+#### 'sanguinisluxuria:teleport'
+- `chance` - optional
+  A floating point number describing the chance for this effect to be applied, with 0 being 0% and 1 being 100%.
+  Defaults to 1.
+- `range` - optional
+  The range of the teleport, in blocks. Must be between 0 and 128
+#### 'sanguinisluxuria:ignite'
+- `chance` - optional
+  A floating point number describing the chance for this effect to be applied, with 0 being 0% and 1 being 100%.
+  Defaults to 1.
+- `time`
+  The time to ignite for, in seconds. Must be between 1 and 4096
 
 ## Applying effects
 When an entity that matches the `entity` field of a blood drain effect has their blood drained,

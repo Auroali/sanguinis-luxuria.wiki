@@ -24,3 +24,8 @@ Only succeeds if all sub-conditions succeed
 
 - `conditions`
 A list of conditions
+
+## sanguinisluxuria:vampire
+Succeeds if the entity is either currently a vampire or currently not a vampire
+- `isVampire`
+If the entity needs to be a vampire for this to succeed

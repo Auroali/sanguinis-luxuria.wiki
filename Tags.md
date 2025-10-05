@@ -34,12 +34,13 @@ their max health instead of half their max health
 Determines if an entity should apply the default toxic blood
 effects when drained
 
-### `sanguinisluxuria:can_drop_blood`
-Determines if an entity should drop blood upon death
-
 ### `sanguinisluxuria:teleporting_blood`
 Determines if an entity should randomly teleport any vampire that drains
 its blood
+
+### 'sanguinisluxuria:vampires_attempt_convert'
+Vampiric Villagers will attempt to convert entities in this tag instead
+of only draining their blood
 
 # Status Effects
 ### `sanguinisluxuria:non_transferable`
@@ -47,7 +48,7 @@ Any effect in this tag cannot be transferred via the infectious ability
 
 # Damage Types
 ### `sanguinisluxuria:vampires_weak_to`
-All effects in this tag are treated as being effective against vampires
+All damage types in this tag are treated as being effective against vampires
 
 # Biomes
 ### `sanguinisluxuria:vampire_villager_spawn`

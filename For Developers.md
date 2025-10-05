@@ -26,4 +26,4 @@ The conversions provider provides an exporter for use with `ConversionJsonBuilde
 The blood effects provider provides an exporter for use with `BloodDrainEffectBuilder`, and exports blood drain effect json files
 
 ### Other Datagen Utilities
-There is also `BloodCauldronRecipeJsonBuilder`, `BloodCauldronFillRecipeJsonBuilder`, and `RitualRecipeJsonBuilder` for use with the regular recipe provider.
+There is also `BloodCauldronRecipeJsonBuilder` and `RitualRecipeJsonBuilder` for use with the regular recipe provider.

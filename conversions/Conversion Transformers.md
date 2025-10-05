@@ -23,8 +23,8 @@ An SNBT string
 ## sanguinisluxuria:conditional
 A transformer that only runs the specified transformer if a condition succeeds.
 
-### condition
-The condition to check
+- `condition`
+The condition to check (see [[Conversion Conditions]])
 
-### transformer
+- `transformer`
 The transformer to run if the condition passes
